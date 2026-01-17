@@ -1,4 +1,4 @@
-# Maintainer: Spencer <you@example.com>
+# Maintainer: NihilDigit <starse.nd233@gmail.com>
 
 pkgname=python-json-five
 pkgver=1.1.2
